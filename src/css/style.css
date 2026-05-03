@@ -1,0 +1,20 @@
+body {
+  width: 1000px;
+  height: 1000px;
+  /* background-color: aqua; */
+}
+
+header {
+  text-align: center;
+}
+
+main {
+  width: auto;
+  height: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
